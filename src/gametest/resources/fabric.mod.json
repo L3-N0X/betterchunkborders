@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "betterchunkborders-gametest",
+	"version": "1.0.0",
+	"name": "Better Chunk Borders Game Tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"de.lenox.gametest.BetterChunkBordersClientGameTest"
+		]
+	}
+}

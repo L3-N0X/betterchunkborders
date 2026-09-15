@@ -7,7 +7,7 @@ plugins {
 //	id("fabric-loom") version "1.17-SNAPSHOT"
 	id("net.fabricmc.fabric-loom") version "1.17-SNAPSHOT"
 	`maven-publish`
-	id("org.jetbrains.kotlin.jvm") version "2.4.0"
+	id("org.jetbrains.kotlin.jvm") version "2.4.20"
 	id("me.modmuss50.mod-publish-plugin") version "2.0.0"
 }
 
@@ -25,6 +25,16 @@ repositories {
 	}
 	maven("https://maven.terraformersmc.com/") {
 		name = "TerraformersMC"
+	}
+}
+
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = "betterchunkborders-gametest"
+		enableGameTests = false
+		enableClientGameTests = true
+		eula = true
 	}
 }
 
