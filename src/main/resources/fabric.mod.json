@@ -14,6 +14,12 @@
 	"icon": "assets/betterchunkborders/icon.png",
 	"environment": "*",
 	"entrypoints": {
+		"client": [
+			{
+				"value": "de.lenox.client.BetterChunkBordersClient",
+				"adapter": "kotlin"
+			}
+		],
 		"modmenu": [
 			{
 				"value": "de.lenox.client.compat.ModMenuIntegration",
@@ -33,7 +39,9 @@
 		"java": ">=25",
 		"fabric-api": "*",
 		"fabric-language-kotlin": "*",
-		"yet_another_config_lib_v3": ">=3.9.6",
+		"yet_another_config_lib_v3": ">=3.9.6"
+	},
+	"suggests": {
 		"modmenu": "*"
 	}
 }

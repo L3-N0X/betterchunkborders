@@ -14,7 +14,7 @@ import java.awt.Color
 object ConfigScreenProvider {
     private val SPACING_VALUES = listOf(1, 2, 4, 8, 16)
 
-    fun createScreen(parent: Screen): Screen {
+    fun createScreen(parent: Screen?): Screen {
         val config = ModConfig.INSTANCE
 
         val builder = YetAnotherConfigLib.createBuilder()

@@ -10,7 +10,7 @@ Better Chunk Borders is a Minecraft Fabric mod that improves the visuals of the 
 - **Terrain Heightmap Adaptation**: Option to adapt borders and gradients to the terrain surface height, with optional sloped terrain gradients and height smoothing.
 - **Player Height Tracking**: Option to make lines and gradients relative to the player's height.
 - **Horizontal Lines**: Add custom horizontal grid lines that can optionally follow the player.
-- **In-Game Configuration**: Configure all options in-game via Mod Menu.
+- **In-Game Configuration**: Configure all options in-game via Mod Menu, the `/betterchunkborders` command, or a keybind (unbound by default).
 
 ## Requirements
 
@@ -20,7 +20,7 @@ Ensure you have the following installed:
 - Fabric API
 - Fabric Language Kotlin
 - YetAnotherConfigLib (YACL)
-- Mod Menu
+- Mod Menu (optional)
 
 ## Building the Mod
 

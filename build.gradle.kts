@@ -129,7 +129,7 @@ publishMods {
 		requires("fabric-api")
 		requires("fabric-language-kotlin")
 		requires("yacl")
-		requires("modmenu")
+		optional("modmenu")
 	}
 }
 
