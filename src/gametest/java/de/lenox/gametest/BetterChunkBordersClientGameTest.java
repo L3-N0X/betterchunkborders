@@ -44,6 +44,15 @@ public class BetterChunkBordersClientGameTest implements FabricClientGameTest {
             }
             context.setScreen(() -> null);
 
+            context.runOnClient(client -> Preset.VANILLA.applyTo(ModConfig.getINSTANCE()));
+            context.setScreen(() -> new ChatScreen("", false));
+            context.getInput().typeChars("/betterchunkborders preset white_grid");
+            context.getInput().pressKey(InputConstants.KEY_RETURN);
+            context.waitTicks(5);
+            if (context.computeOnClient(client -> ModConfig.getINSTANCE().getGridSpacing()) != 4) { // Vanilla uses 2, White Grid uses 4
+                throw new AssertionError("/betterchunkborders preset white_grid did not apply the preset");
+            }
+
             KeyMapping openConfigKey = context.computeOnClient(client -> Arrays.stream(client.options.keyMappings)
                     .filter(mapping -> mapping.getName().equals("key.betterchunkborders.open_config"))
                     .findFirst()
